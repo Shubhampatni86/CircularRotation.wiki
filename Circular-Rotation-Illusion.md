@@ -10,4 +10,4 @@ In one of prototype work I found there is no SDK support to move views as group 
 * Find if going clock or anti-clock wise direction.: This is done using Seek Bar implementation.
 
 **Final Result:**
-![Rotation View](https://drive.google.com/open?id=0B9mcbQeaH5M-eXd0NmxyZW83RWM&authuser=0)
+![Circular Rotation](http://s17.postimg.org/zbqf2ke7z/Screen_Shot_2015_06_28_at_2_26_41_am.png)
